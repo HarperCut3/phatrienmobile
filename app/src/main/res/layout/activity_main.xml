@@ -42,4 +42,14 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/str_clickme_to_say_hello" />
+
+    <Button
+        android:onClick="openCalculator"
+        android:id="@+id/btnOpenCalculator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mở Calculator"
+        android:backgroundTint="@color/blue"
+        android:textColor="@color/white"
+        android:textSize="18sp" />
 </LinearLayout>
